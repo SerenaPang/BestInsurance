@@ -1,0 +1,17 @@
+com/bestinsurance/api/controllers/SubscriptionCRUDControllerTest.class
+com/bestinsurance/api/controllers/SubscriptionQueryTest$1.class
+com/bestinsurance/api/jpa/AbstractCustomerInitializedTest.class
+com/bestinsurance/api/services/PolicyServiceTest$TestConf.class
+com/bestinsurance/api/controllers/CustomerControllerSearchTest.class
+com/bestinsurance/api/jpa/CustomerQueriesTest.class
+com/bestinsurance/api/jpa/AbstractCustomerWithAssociationsTest.class
+com/bestinsurance/api/controllers/CustomerControllerFiltersTest$CustomerSearchTestHelper.class
+com/bestinsurance/api/jpa/AbstractPolicyInitializedTest.class
+com/bestinsurance/api/controllers/SubscriptionQueryTest.class
+com/bestinsurance/api/controllers/CsvUploadTest.class
+com/bestinsurance/api/jpa/AbstractCustomerSubcriptionStatesTest.class
+com/bestinsurance/api/controllers/CustomerControllerFiltersTest.class
+com/bestinsurance/api/BestInsuranceApiApplicationTests.class
+com/bestinsurance/api/controllers/PolicyControllerTest.class
+com/bestinsurance/api/jpa/PersistenceEntitiesUtil.class
+com/bestinsurance/api/services/PolicyServiceTest.class

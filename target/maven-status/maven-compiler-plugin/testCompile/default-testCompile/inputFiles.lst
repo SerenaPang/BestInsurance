@@ -1,0 +1,14 @@
+/Users/serenapang/Development/ManningProject/SerenaPang-spring-security-lp/src/test/java/com/bestinsurance/api/jpa/AbstractPolicyInitializedTest.java
+/Users/serenapang/Development/ManningProject/SerenaPang-spring-security-lp/src/test/java/com/bestinsurance/api/jpa/CustomerQueriesTest.java
+/Users/serenapang/Development/ManningProject/SerenaPang-spring-security-lp/src/test/java/com/bestinsurance/api/controllers/SubscriptionQueryTest.java
+/Users/serenapang/Development/ManningProject/SerenaPang-spring-security-lp/src/test/java/com/bestinsurance/api/jpa/AbstractCustomerInitializedTest.java
+/Users/serenapang/Development/ManningProject/SerenaPang-spring-security-lp/src/test/java/com/bestinsurance/api/jpa/AbstractCustomerWithAssociationsTest.java
+/Users/serenapang/Development/ManningProject/SerenaPang-spring-security-lp/src/test/java/com/bestinsurance/api/BestInsuranceApiApplicationTests.java
+/Users/serenapang/Development/ManningProject/SerenaPang-spring-security-lp/src/test/java/com/bestinsurance/api/controllers/CsvUploadTest.java
+/Users/serenapang/Development/ManningProject/SerenaPang-spring-security-lp/src/test/java/com/bestinsurance/api/services/PolicyServiceTest.java
+/Users/serenapang/Development/ManningProject/SerenaPang-spring-security-lp/src/test/java/com/bestinsurance/api/jpa/PersistenceEntitiesUtil.java
+/Users/serenapang/Development/ManningProject/SerenaPang-spring-security-lp/src/test/java/com/bestinsurance/api/controllers/PolicyControllerTest.java
+/Users/serenapang/Development/ManningProject/SerenaPang-spring-security-lp/src/test/java/com/bestinsurance/api/jpa/AbstractCustomerSubcriptionStatesTest.java
+/Users/serenapang/Development/ManningProject/SerenaPang-spring-security-lp/src/test/java/com/bestinsurance/api/controllers/CustomerControllerFiltersTest.java
+/Users/serenapang/Development/ManningProject/SerenaPang-spring-security-lp/src/test/java/com/bestinsurance/api/controllers/CustomerControllerSearchTest.java
+/Users/serenapang/Development/ManningProject/SerenaPang-spring-security-lp/src/test/java/com/bestinsurance/api/controllers/SubscriptionCRUDControllerTest.java
